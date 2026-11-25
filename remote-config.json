@@ -1,11 +1,11 @@
 {
-  "lanUrl": "http://192.168.178.51:4040",
+  "lanUrl": "http://192.168.178.108:4040",
   "apkUrl": "https://github.com/namikazeomar155/mobil-uygulama/releases/latest/download/Namikaze-AI.apk",
   "version": "3.4.2",
-  "bridgeUrl": "https://gather-eddie-interface-marketplace.trycloudflare.com",
+  "bridgeUrl": "https://prayers-reviewer-vehicle-cons.trycloudflare.com",
   "bundleUrl": "https://github.com/namikazeomar155/mobil-uygulama/releases/latest/download/index.android.bundle",
   "announcement": "✨ Namikaze AI v3.4.2: Görünür ikonlar, çevrimdışı komutlar ve kesintisiz bağlantı!",
-  "updatedAt": "2026-11-22T12:22:57.913Z",
-  "backupTunnelUrl": "https://gather-eddie-interface-marketplace.trycloudflare.com",
+  "updatedAt": "2026-11-25T21:23:14.143Z",
+  "backupTunnelUrl": "https://prayers-reviewer-vehicle-cons.trycloudflare.com",
   "bundleVersion": "3.4.2"
 }
